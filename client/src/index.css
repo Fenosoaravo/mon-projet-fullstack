@@ -1,0 +1,32 @@
+/* // mon-projet-fullstack/client/src/index.css */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+:root {
+  --text-color: white;
+}
+
+.dark {
+  --text-color: transparent;
+  --gradient: linear-gradient(to right, #f9a8d4, #c084fc, #93c5fd);
+}
+
+/* TEXTE NORMAL */
+/* .text-global {
+  color: var(--text-color);
+} */
+.text-global {
+  color: black;
+}
+
+/* TEXTE GRADIENT */
+/* .dark .text-global {
+  background: var(--gradient);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+} */
+.dark .text-global {
+  color: white;
+}
+/* STOOP */

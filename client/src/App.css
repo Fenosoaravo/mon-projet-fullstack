@@ -1,0 +1,117 @@
+.App {
+  text-align: center;
+}
+
+.App-logo {
+  height: 40vmin;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .App-logo {
+    animation: App-logo-spin infinite 20s linear;
+  }
+}
+
+.App-header {
+  background-color: #282c34;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  color: white;
+}
+
+.App-link {
+  color: #61dafb;
+}
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* ==============================
+   SCROLL GLOBAL
+============================== */
+
+html {
+  overflow-x: hidden;
+  scroll-behavior: smooth;
+}
+
+/* Scrollbar générale */
+::-webkit-scrollbar {
+  width: 4px;
+  height: 8px;
+}
+
+::-webkit-scrollbar:hover {
+  width: 10px;
+}
+
+::-webkit-scrollbar-thumb {
+  box-shadow: 0 0 6px rgba(0, 0, 0, 0.3);
+  background: #777;
+  border-radius: 10px;
+}
+
+/* ==============================
+   SIDEBAR SCROLLBAR
+============================== */
+
+.sidebar {
+  overflow-y: auto;
+  overflow-x: hidden;
+  scrollbar-width: thin;
+  scrollbar-color: transparent transparent;
+}
+
+.sidebar:hover {
+scrollbar-color: #a78bfa transparent;
+}
+
+.sidebar::-webkit-scrollbar {
+width: 4px;
+}
+
+.sidebar:hover::-webkit-scrollbar {
+width: 6px;
+}
+
+.sidebar::-webkit-scrollbar-track {
+background: transparent;
+}
+
+.sidebar::-webkit-scrollbar-thumb {
+background: transparent;
+border-radius: 10px;
+}
+
+.sidebar:hover::-webkit-scrollbar-thumb {
+background: #777;
+}
+
+.sidebar::-webkit-scrollbar-thumb:hover {
+background: #a78bfa;
+}
+
+/* =========================================
+   FLUENTIA — 3D ACHIEVEMENT ANIMATIONS
+========================================= */
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+
+  50% {
+    transform: translateY(-14px);
+  }
+}

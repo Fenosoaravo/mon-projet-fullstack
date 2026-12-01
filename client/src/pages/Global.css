@@ -1,0 +1,52 @@
+/* VARIABLES GLOBALES */
+:root {
+    --text-color: white;
+}
+
+/* .dark {
+  color: red;
+  --text-color: transparent;
+  --gradient: linear-gradient(to right, #93c5fd, #c084fc, #f9a8d4);
+} */
+
+/* CLASSE GLOBALE */
+/* .text-global {
+  color: var(--text-color);
+}
+
+.dark .text-global {
+  background: var(--gradient);
+  -webkit-background-clip: text;
+  background-clip: text;
+} */
+.my-glass {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(40px);
+  -webkit-backdrop-filter: blur(40px);
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+  transition: all 0.3s ease;
+}
+.dark .my-glass {
+  color: var(--text-color);
+}
+@media (min-width: 768px) {
+  .my-glass {
+    background: transparent;
+    backdrop-filter: none;
+    border-top: none;
+  }
+}
+/* perspective container -- Affichage en mode mosaîque 3D */
+/* .grid {
+  perspective: 1000px;
+} */
+
+/* effet carte 3D */
+/* .grid > div {
+  transform: translateZ(0);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.grid > div:hover {
+  transform: translateY(-5px) scale(1.02);
+} */
