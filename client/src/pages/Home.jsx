@@ -156,6 +156,10 @@ export default function GlassmorphismHome() {
   // }, [notification]);
 
   useEffect(() => {
+    document.title = "Flux";
+  }, []);
+
+  useEffect(() => {
     if (!user?.id) return;
 
     // socket.emit("joinRoom", user.id);

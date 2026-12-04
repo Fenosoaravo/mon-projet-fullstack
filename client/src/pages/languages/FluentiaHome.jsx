@@ -1386,6 +1386,10 @@ function FluentiaHome() {
     setRecordTime(0);
   };
 
+  useEffect(() => {
+    document.title = "Fluentia";
+  }, []);
+
   // ==========================================
   // INTERNET CONNECTION DETECTION
   // ==========================================

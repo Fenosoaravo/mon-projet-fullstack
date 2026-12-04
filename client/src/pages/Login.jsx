@@ -1,4 +1,4 @@
-import React, { useState } from "react";
+import React, { useState, useEffect } from "react";
 import { Link, useNavigate } from "react-router-dom";
 import axios from "axios";
 import { Mail, Lock, Eye, EyeOff, Orbit, ArrowRight, } from "lucide-react";
@@ -101,6 +101,9 @@ function Login() {
   const handleGoogleLogin = () => {
     window.location.href = "http://localhost:5000/api/auth/google";
   };
+  useEffect(() => {
+    document.title = "Flux";
+  }, []);
 
   return (
     <div className="relative min-h-screen flex items-center justify-center

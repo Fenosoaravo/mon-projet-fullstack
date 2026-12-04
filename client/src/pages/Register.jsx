@@ -1,5 +1,5 @@
 
-import React, { useState } from "react";
+import React, { useState, useEffect } from "react";
 import axios from "axios";
 import {
   Mail,
@@ -137,6 +137,9 @@ function Register() {
       setLoading(false);
     }
   };
+  useEffect(() => {
+    document.title = "Flux";
+  }, []);
 
   return (
     <div className="relative min-h-screen flex items-center justify-center
